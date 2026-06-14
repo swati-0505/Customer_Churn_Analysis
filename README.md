@@ -46,6 +46,8 @@ min_samples_leaf = 2
 Plotted confusion matrix and ROC curves for all models. Identified the top 10 most important features influencing churn — tenure, monthly charges, and contract type were among the highest.
 
 👩‍💻 Author
-Swati
+Swati Swagatika Sahoo
+
 B.Tech CSE@SUIIT
+
 GitHub: https://github.com/swati-0505
